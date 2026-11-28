@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleDisplayName</key><string>HDMI View</string>
+<key>CFBundleExecutable</key><string>HDMI View</string>
+<key>CFBundleIdentifier</key><string>com.hdmiview.mac</string>
+<key>CFBundleName</key><string>HDMI View</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSCameraUsageDescription</key><string>HDMI View needs camera access to display live video from your USB HDMI capture card.</string>
+<key>NSCameraUseExternalDeviceType</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>HDMI View needs microphone access to play HDMI audio from your USB capture card. Built-in microphones are never selected automatically.</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict>
+</plist>
