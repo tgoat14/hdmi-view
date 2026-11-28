@@ -1,0 +1,24 @@
+// !$*UTF8*$!
+{archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+A00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DeviceConfiguration.m; sourceTree = "<group>"; };
+B00000000000000000000004 = {isa = PBXBuildFile; fileRef = A00000000000000000000004; };A00000000000000000000000 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App.swift"; sourceTree = "<group>"; };
+B00000000000000000000000 = {isa = PBXBuildFile; fileRef = A00000000000000000000000; };
+A00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Capture.swift"; sourceTree = "<group>"; };
+B00000000000000000000001 = {isa = PBXBuildFile; fileRef = A00000000000000000000001; };
+A00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Renderer.swift"; sourceTree = "<group>"; };
+B00000000000000000000002 = {isa = PBXBuildFile; fileRef = A00000000000000000000002; };
+A00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audio.swift"; sourceTree = "<group>"; };
+B00000000000000000000003 = {isa = PBXBuildFile; fileRef = A00000000000000000000003; };
+C00000000000000000000000 = {isa = PBXGroup; children = (C00000000000000000000001,C00000000000000000000002); sourceTree = "<group>"; };
+C00000000000000000000001 = {isa = PBXGroup; path = HDMIView; children = (A00000000000000000000004,A00000000000000000000000,A00000000000000000000001,A00000000000000000000002,A00000000000000000000003); sourceTree = "<group>"; };
+C00000000000000000000002 = {isa = PBXGroup; name = Products; children = (C00000000000000000000003); sourceTree = "<group>"; };
+C00000000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "HDMI View.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+D00000000000000000000000 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000004,B00000000000000000000000,B00000000000000000000001,B00000000000000000000002,B00000000000000000000003); runOnlyForDeploymentPostprocessing = 0; };
+E00000000000000000000000 = {isa = PBXNativeTarget; buildConfigurationList = F00000000000000000000001; buildPhases = (D00000000000000000000000); buildRules = (); dependencies = (); name = "HDMI View"; productName = "HDMI View"; productReference = C00000000000000000000003; productType = "com.apple.product-type.application"; };
+E00000000000000000000001 = {isa = PBXProject; attributes = {LastUpgradeCheck = 2700; }; buildConfigurationList = F00000000000000000000000; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en,Base); mainGroup = C00000000000000000000000; productRefGroup = C00000000000000000000002; projectDirPath = ""; projectRoot = ""; targets = (E00000000000000000000000); };
+F00000000001000000000000 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES;}; name = Debug; };
+F00000000001000000000001 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES;}; name = Release; };
+F00000000000000000000000 = {isa = XCConfigurationList; buildConfigurations = (F00000000001000000000000,F00000000001000000000001); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+F00000000002000000000000 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OBJC_BRIDGING_HEADER = HDMIView/DeviceConfiguration.h; ENABLE_DEBUG_DYLIB = NO; PRODUCT_NAME = "HDMI View"; PRODUCT_BUNDLE_IDENTIFIER = com.hdmiview.mac; INFOPLIST_FILE = HDMIView/Info.plist; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; ENABLE_HARDENED_RUNTIME = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug; };
+F00000000002000000000001 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OBJC_BRIDGING_HEADER = HDMIView/DeviceConfiguration.h; ENABLE_DEBUG_DYLIB = NO; PRODUCT_NAME = "HDMI View"; PRODUCT_BUNDLE_IDENTIFIER = com.hdmiview.mac; INFOPLIST_FILE = HDMIView/Info.plist; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; ENABLE_HARDENED_RUNTIME = YES; SWIFT_OPTIMIZATION_LEVEL = "-O";}; name = Release; };
+F00000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (F00000000002000000000000,F00000000002000000000001); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };}; rootObject = E00000000000000000000001;}
